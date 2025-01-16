@@ -17,6 +17,8 @@ This will install typescript `4.5.5` globally.
 npm install
 ```
 
+Note: if you are on Lunix or Raspberry Pi you will need to comment out `new MakerSquirrel({}),` in `forge.config.ts` to avoid the build hanging due to a bug where Electron Forge tries to load a Windows exe.
+
 ## Starting a new Project 
 1. Duplicate the `.env.example` and rename the new file `.env`
 2. Duplicate the `src\applications\GetStarted` folder and re-name the folder to the name of your app. In this example we are naming the folder `YourNewApp`.
